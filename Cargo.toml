@@ -1,0 +1,8 @@
+[package]
+name = "iron-curtain-typestate-demo"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Minimal zero-allocation no_std typestate safety gate pattern."
+
+[dependencies]
